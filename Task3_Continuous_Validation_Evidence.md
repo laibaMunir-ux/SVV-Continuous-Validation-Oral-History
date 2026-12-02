@@ -12,8 +12,6 @@ The following evidence is generated and preserved on **every** CI pipeline execu
 | Validation report | Overall validation summary: criteria satisfied (8 of 9), pass rate, coverage, and recommendation | 8/9 criteria satisfied, coverage 86%, **Do not merge: fix performance** | `validation_report.md` (uploaded artifact) |
 
 ## Sample Validation Report (generated per run)
-
-```
 =====================================
  VALIDATION REPORT
 =====================================
